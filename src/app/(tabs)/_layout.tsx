@@ -10,7 +10,7 @@ export default function TabLayout() {
   const waiting = data.rounds.filter((r) => r.attester_id === me.id && r.status === 'pending').length;
   const icon = (name: keyof typeof MaterialCommunityIcons.glyphMap) => ({ tabBarIcon: ({ color, size }: { color: any; size: number }) => <MaterialCommunityIcons name={name} color={color} size={size} /> });
   return (
-    <Tabs screenOptions={{ headerShown: false, tabBarActiveTintColor: c.go, tabBarInactiveTintColor: c.mute, tabBarStyle: { backgroundColor: c.bg, borderTopColor: c.line, height: 60 + bottom, paddingTop: 4, paddingBottom: bottom + 4 }, tabBarLabelStyle: { fontSize: 12, fontWeight: '600' } }}>
+    <Tabs screenOptions={{ headerShown: false, tabBarActiveTintColor: c.go, tabBarInactiveTintColor: c.mute, tabBarStyle: { backgroundColor: c.bg, borderTopColor: c.line, height: 64 + bottom, paddingTop: 4, paddingBottom: bottom + 4 }, tabBarLabelStyle: { fontSize: 12, lineHeight: 17, fontWeight: '600' } }}>
       <Tabs.Screen name="index" options={{ title: 'Standings', ...icon('trophy-outline') }} />
       <Tabs.Screen name="score" options={{ title: 'Score', tabBarBadge: waiting || undefined, ...icon('golf') }} />
       <Tabs.Screen name="news" options={{ title: 'News', ...icon('bullhorn-outline') }} />

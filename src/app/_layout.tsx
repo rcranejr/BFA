@@ -1,4 +1,5 @@
-import { BarlowCondensed_700Bold, useFonts } from '@expo-google-fonts/barlow-condensed';
+import { BarlowCondensed_700Bold } from '@expo-google-fonts/barlow-condensed/700Bold';
+import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
